@@ -1,0 +1,176 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #fff6fb;
+    color: #4a2c3a;
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(90deg, #ff9acb, #ffd6e8);
+    padding: 1rem 2rem;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+nav a {
+    text-decoration: none;
+    color: #4a2c3a;
+    font-weight: 600;
+}
+
+.logo{
+    width: 200px;
+}
+
+.Gelatina {
+  min-height: 80vh;
+  background-image: url(img/banner.svg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+
+  position: relative;
+}
+
+.Gelatina::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 182, 213, 0.30); 
+}
+
+.text {
+  position: relative;
+  z-index: 1;
+  background: rgba(255, 255, 255, 0.85);
+  padding: 2.5rem 3rem;
+  border-radius: 25px;
+  max-width: 600px;
+}
+
+.Gelatina h1 {
+  font-size: 3rem;
+  color: #d63384;
+}
+
+.Gelatina p {
+  margin: 1rem 0;
+  font-size: 1.1rem;
+}
+
+
+.Gelatina h1 {
+    font-size: 2.5rem;
+    color: #d63384;
+}
+
+.Gelatina p {
+    margin: 1rem 0;
+}
+
+.btn {
+    background: #ff6fb1;
+    color: white;
+    padding: 0.8rem 1.5rem;
+    border-radius: 25px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.productos {
+    padding: 3rem 2rem;
+    text-align: center;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.card {
+    background: white;
+    border-radius: 20px;
+    padding: 1.5rem;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+}
+
+.cardF{
+    width: 20vw;
+}
+
+.cardL{
+    width: 20vw;
+}
+
+.cardU{
+    width: 20vw;
+}
+
+.cardP{
+    width: 30vw;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.10);
+}
+
+.cardB{
+    width: 30vw;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.10);
+}
+
+
+.card h3 {
+    margin-top: 1rem;
+    color: #ff6fb1;
+}
+
+.especiales {
+    background: #ffe4f1;
+    padding: 3rem 2rem;
+    text-align: center;
+}
+
+.especiales-img {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+footer {
+    background: #ff9acb;
+    color: white;
+    text-align: center;
+    padding: 2rem;
+}
+
+.logoFoo{
+    width: 300px;
+    padding-top: 10px;
+}
